@@ -1,0 +1,4 @@
+.claude/
+/go-tui
+*.log
+.DS_Store
